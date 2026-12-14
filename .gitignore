@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+.expo/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Databases and generated data
+chroma_db/
+*.db
+*.sqlite3
+
+# Uploaded files
+backend/uploads/
+
+# Build files
+dist/
+build/
+.expo-shared/
+
+# System files
+.DS_Store
+
+# Archives
+*.zip
